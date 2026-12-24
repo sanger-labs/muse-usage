@@ -1,9 +1,9 @@
 {
-  "used_pct": 11,
-  "reset_text": "12月25日 周五 06:59",
-  "reset_iso": "2026-12-25T06:59:00+08:00",
+  "used_pct": 0,
+  "reset_text": "1月1日 周五 06:59",
+  "reset_iso": "2027-01-01T06:59:00+08:00",
   "extra_left_b": 26,
   "extra_used_pct": 0,
   "extra_text": "剩余约 260 亿",
-  "updated_at": "2026-12-24T07:57:06+08:00"
+  "updated_at": "2026-12-25T07:57:06+08:00"
 }
